@@ -417,7 +417,8 @@
       "scanQRCode": "掃描二維碼登入",
       "invalidQR": "無效的二維碼",
       "sessionNotFound": "會話未找到或已過期",
-      "alreadyApproved": "會話已被批准"
+      "alreadyApproved": "會話已被批准",
+      "close": "關閉"
     }
   },
   "vault": {
