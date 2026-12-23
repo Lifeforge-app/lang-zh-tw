@@ -11,7 +11,15 @@
       "dateOfBirth": "出生日期",
       "twoFA": "雙重認證",
       "oauth": "OAuth提供商",
-      "scanToLogin": "掃碼登入"
+      "scanToLogin": "掃碼登入",
+      "smtpHost": "SMTP 主機",
+      "smtpPort": "SMTP 連接埠",
+      "smtpSecure": "安全連線",
+      "smtpUsername": "SMTP 使用者名稱",
+      "smtpPassword": "SMTP 密碼",
+      "smtpFromName": "寄件者名稱",
+      "smtpFromEmail": "寄件者電子郵件",
+      "smtpActions": "儲存並測試"
     },
     "desc": {
       "profilePicture": "上傳個人資料圖片以個性化您的帳戶。",
@@ -22,7 +30,16 @@
       "dateOfBirth": "設置您的出生日期，我們會給您一個驚喜！",
       "twoFA": "在登錄系統时啟用雙重身份驗證。",
       "oauth": "配置OAuth提供商以啟用第三方登入。",
-      "scanToLogin": "允許透過已驗證裝置掃描 QR 碼登入。"
+      "scanToLogin": "允許透過已驗證裝置掃描 QR 碼登入。",
+      "passwordReset": "寄送密碼重設連結至帳戶電子郵件以變更密碼。",
+      "smtpHost": "用於寄送郵件的 SMTP 伺服器主機名稱。",
+      "smtpPort": "SMTP 伺服器監聽的連接埠，通常為 587 或 465。",
+      "smtpSecure": "啟用隱式 TLS（通常用於連接埠 465）。連接埠 587 使用 STARTTLS 時請關閉。",
+      "smtpUsername": "用於驗證 SMTP 伺服器的使用者名稱。",
+      "smtpPassword": "與 SMTP 使用者名稱關聯的密碼。",
+      "smtpFromName": "顯示在寄件郵件中的寄件者名稱。",
+      "smtpFromEmail": "用作寄件郵件寄件者的電子郵件地址。",
+      "smtpActions": "儲存 SMTP 設定或寄送測試郵件以驗證連線。"
     },
     "empty": "未設置"
   },
@@ -55,11 +72,15 @@
     "oauthProvider": {
       "create": "新增OAuth提供商",
       "update": "更新OAuth提供商"
-    }
+    },
+    "testSmtp": "寄送測試郵件"
   },
   "buttons": {
     "changePassword": "更改密碼",
-    "configure": "配置"
+    "configure": "配置",
+    "save": "儲存",
+    "sendResetEmail": "寄送重設郵件",
+    "sendTestEmail": "寄送測試郵件"
   },
   "inputs": {
     "dateOfBirth": "出生日期",
@@ -82,6 +103,39 @@
       "provider": "提供商",
       "clientId": "客戶端ID",
       "clientSecret": "客戶端密鑰"
+    },
+    "smtpHost": {
+      "label": "SMTP 主機",
+      "placeholder": "smtp.example.com"
+    },
+    "smtpPort": {
+      "label": "SMTP 連接埠",
+      "placeholder": "587"
+    },
+    "smtpSecure": {
+      "label": "使用安全連線 (TLS/SSL)",
+      "description": "啟用隱式 TLS（通常用於連接埠 465）。連接埠 587 使用 STARTTLS 時請關閉。"
+    },
+    "smtpUsername": {
+      "label": "使用者名稱",
+      "placeholder": "輸入 SMTP 使用者名稱"
+    },
+    "smtpPassword": {
+      "label": "密碼",
+      "placeholder": "輸入 SMTP 密碼",
+      "placeholderConfigured": "留空以保留已儲存的密碼"
+    },
+    "smtpFromName": {
+      "label": "寄件者名稱",
+      "placeholder": "LifeForge"
+    },
+    "smtpFromEmail": {
+      "label": "寄件者電子郵件",
+      "placeholder": "noreply@example.com"
+    },
+    "testRecipient": {
+      "label": "收件者電子郵件",
+      "placeholder": "輸入收件者電子郵件地址"
     }
   },
   "messages": {
@@ -92,6 +146,16 @@
     "oauth": {
       "changeConfirm": "您確定要更改OAuth憑證嗎？",
       "changeAlert": "更新客戶端ID和密鑰將取代現有內容。此操作不可逆。"
+    },
+    "smtp": {
+      "saveSuccess": "SMTP 設定儲存成功。",
+      "saveError": "儲存 SMTP 設定失敗。",
+      "testSuccess": "測試郵件寄送成功。",
+      "testError": "寄送測試郵件失敗。"
+    },
+    "passwordReset": {
+      "sent": "密碼重設連結已寄送至帳戶電子郵件。",
+      "error": "寄送密碼重設郵件失敗。"
     }
   },
   "misc": {
@@ -102,6 +166,15 @@
   },
   "tabs": {
     "personalInformation": "個人資料",
-    "accountAndSecurity": "帳戶與安全"
+    "accountAndSecurity": "帳戶與安全",
+    "smtpConfiguration": "SMTP 設定"
+  },
+  "validation": {
+    "smtpHostRequired": "SMTP 主機為必填項",
+    "smtpPortInvalid": "連接埠必須為 1 到 65535 之間的整數",
+    "smtpFromEmailRequired": "寄件者電子郵件為必填項",
+    "smtpFromEmailInvalid": "電子郵件地址無效",
+    "smtpRecipientRequired": "收件者電子郵件為必填項",
+    "smtpRecipientInvalid": "電子郵件地址無效"
   }
 }
