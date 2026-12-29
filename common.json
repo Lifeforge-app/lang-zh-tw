@@ -385,25 +385,6 @@
       "passwordResetSent": "密碼重設連結已寄送至帳戶電子郵件。",
       "passwordResetInvalid": "此重設連結無效或已過期。請重新請求。"
     },
-    "qrLogin": {
-      "title": "掃碼登入",
-      "description": "使用其他設備登入您的帳戶。",
-      "expired": "二維碼已過期",
-      "clickToRefresh": "點擊刷新",
-      "approved": "登入已批准！正在跳轉...",
-      "waiting": "等待批准中...",
-      "approvalTitle": "批准登入",
-      "approvalDescription": "一台裝置正在請求登入您的帳戶",
-      "browserInfo": "裝置資訊",
-      "approve": "批准登入",
-      "deny": "拒絕",
-      "success": "登入已成功批准",
-      "scanQRCode": "掃描二維碼登入",
-      "invalidQR": "無效的二維碼",
-      "sessionNotFound": "會話未找到或已過期",
-      "alreadyApproved": "會話已被批准",
-      "close": "關閉"
-    },
     "resetPassword": {
       "title": "重設密碼",
       "desc": "為您的帳戶選擇新密碼。",
